@@ -7,7 +7,7 @@ These Terms of Service (“Terms”) govern your use of Animo, previously called
 ## 1) Who we are
 
 Animo is provided by Amba Ventures, a business based in South Africa (“we”, “us”, “our”).
-Support: aashiksingh@gmail.com
+Support: aashik@ambaventures.co.za
 
 ## 2) The app is not medical advice
 
@@ -102,4 +102,4 @@ If we update these Terms, we’ll revise the “Effective date” and publish th
 ## 15) Contact
 
 Amba Ventures
-Questions? Email aashiksingh@gmail.com.
+Questions? Email aashik@ambaventures.co.za.

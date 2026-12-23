@@ -15,7 +15,7 @@ This policy explains what Animo (previously called CortiCoach) does with your in
 
 Animo is provided by Amba Ventures, a business based in South Africa ("we", "us", "our"). We are responsible for the information described in this policy.
 
-Contact: aashiksingh@gmail.com
+Contact: aashik@ambaventures.co.za
 
 ## 2. Health data on your devices
 
@@ -121,7 +121,7 @@ Where the law asks for a legal reason, we rely on:
 
 ## 10. Your rights
 
-Depending on where you live, including under South Africa's POPIA and Europe's GDPR, you can ask us to show you, correct or delete the information we hold about you, or object to how we use it. Email aashiksingh@gmail.com and we will reply within 30 days.
+Depending on where you live, including under South Africa's POPIA and Europe's GDPR, you can ask us to show you, correct or delete the information we hold about you, or object to how we use it. Email aashik@ambaventures.co.za and we will reply within 30 days.
 
 Usage information is linked only to a random ID, so we may not be able to tell which of it is yours.
 
@@ -142,4 +142,4 @@ If we change this policy, we will update the date at the top and post the new ve
 ## 14. Contact
 
 Amba Ventures
-aashiksingh@gmail.com
+aashik@ambaventures.co.za
